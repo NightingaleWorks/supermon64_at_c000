@@ -129,6 +129,9 @@ Enter a new address and bytes on a memory line, or use `A` to assemble instructi
 
 Executing a 6502 `BRK` instruction enters Supermon+64 through the break handler. The monitor displays the saved program counter, status, accumulator, X and Y registers, and stack pointer. The register display can be edited, and `G` resumes execution using those saved values.
 
+![Tested on real C64 hardware](./tested_c64.png)
+*Badge artwork generated with Gemini (Google).*
+
 ## License and provenance
 
 This repository does not add a license to the historical Supermon+64 source or PRG.
